@@ -1,5 +1,5 @@
 # **Takeaways** 
-**Numbers and Math**
+**Numbers and Math** <br />
 This exercise has lots of math symbols. Let’s name them right away so you know what they are
 called. As you type this one in, say the names. When saying them feels boring, you can stop saying
 them. 
