@@ -37,10 +37,10 @@ can make them work.
 * \v &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ASCII vertical tab (VT)
 * \ooo &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Character with octal value oo
 * \xhh &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Character with hex value hh
-<br />
+<br /><br />
 Here’s a tiny piece of fun code to try out:<br />
 `
-while True:
-for i in ["/","- ","|","\\","|"]:
-print "%s\r" % i,
+while True: 
+    for i in ["/","- ","|","\\","|"]:
+        print "%s\r" % i,
 `
