@@ -39,8 +39,37 @@ can make them work.
 * \xhh &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Character with hex value hh
 <br /><br />
 Here’s a tiny piece of fun code to try out:<br />
-`
+```python
 while True: 
     for i in ["/","- ","|","\\","|"]:
         print "%s\r" % i,
-`
+```
+<br /> <br />
+**Names, Variables, Code, Functions**
+```python
+# this one is like your scripts with argvs
+def print_two(*args):
+    arg1, arg2 = args
+    print "arg1: %r, arg2: %r" % (arg1, arg2)
+
+
+# ok that *args is actually pointless, we can just do this
+def print_two_again(arg1, arg2):
+    print "arg1: %r, arg2: %r" % (arg1, arg2)
+
+
+# print one arg
+def print_one(arg1):
+    print "arg1 : %r" % arg1
+
+
+# print nothing :)
+def print_none():
+    print "I'm nothing :)"
+
+print_two("1", "2")
+print_two_again(11, 22)
+print_one("One")
+print_none()
+
+```
