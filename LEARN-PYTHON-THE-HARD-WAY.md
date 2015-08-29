@@ -2,7 +2,7 @@
 **Numbers and Math** <br />
 This exercise has lots of math symbols. Let’s name them right away so you know what they are
 called. As you type this one in, say the names. When saying them feels boring, you can stop saying
-them. 
+them. <br />
 Here are the names:
 * - + plus
 * -  minus
@@ -16,39 +16,24 @@ Here are the names:
 
 ***
 
-**Escape Sequences**
+**Escape Sequences** <br />
 This is the list of all the escape sequences Python supports. You may not use many of these, but
 memorize their format and what they do anyway. Also try them out in some strings to see if you
 can make them work.
-* Escape        What it does.
-* \\            Backslash (\)
-* \'
-* \"
-* \a
-* \b
-* \f
-* \n
-* \N{name}
-* \r
-* \t
-* \uxxxx
-* \Uxxxxxxxx
-* \v
-* \ooo
-* \xhh
 
-
-Single-quote (')
-Double-quote (")
-ASCII bell (BEL)
-ASCII backspace (BS)
-ASCII formfeed (FF)
-ASCII linefeed (LF)
-Character named name in the Unicode database (Unicode only)
-ASCII carriage return (CR)
-ASCII horizontal tab (TAB)
-Character with 16-bit hex value xxxx (Unicode only)
-Character with 32-bit hex value xxxxxxxx (Unicode only)
-ASCII vertical tab (VT)
-Character with octal value oo
-Character with hex value hh
+* Escape&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;What it does.
+* \\ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Backslash (\) 
+* \' &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Single-quote (')
+* \" &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Double-quote (")
+* \a &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ASCII bell (BEL)
+* \b &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ASCII backspace (BS)
+* \f &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ASCII formfeed (FF)
+* \n &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ASCII linefeed (LF)
+* \N{name} &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Character named name in the Unicode database (Unicode only)
+* \r &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ASCII carriage return (CR)
+* \t &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ASCII horizontal tab (TAB)
+* \uxxxx &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Character with 16-bit hex value xxxx (Unicode only)
+* \Uxxxxxxxx &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Character with 32-bit hex value xxxxxxxx (Unicode only)
+* \v &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ASCII vertical tab (VT)
+* \ooo &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Character with octal value oo
+* \xhh &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Character with hex value hh
