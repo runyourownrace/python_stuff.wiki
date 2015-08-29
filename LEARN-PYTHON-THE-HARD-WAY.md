@@ -44,7 +44,10 @@ while True:
     for i in ["/","- ","|","\\","|"]:
         print "%s\r" % i,
 ```
-<br /> <br />
+
+***
+
+<br />
 **Names, Variables, Code, Functions**
 ```python
 # this one is like your scripts with argvs
@@ -73,3 +76,6 @@ print_one("One")
 print_none()
 
 ```
+***
+**The Truth Tables**<br />
+
